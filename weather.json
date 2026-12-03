@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-03T07:00:02",
+    "updated":  "2026-12-03T07:30:03",
     "flyingHours":  "09:00-19:00",
     "forecastDays":  5,
     "sites":  [
@@ -694,7 +694,7 @@
                                        "cloudBase":  100,
                                        "direction":  "V",
                                        "degrees":  280,
-                                       "weatherCode":  3,
+                                       "weatherCode":  0,
                                        "reason":  "Vindretningen er marginal (V), Marginal vind (3-4 m/s)",
                                        "primaryReason":  "Vindretningen er marginal (V)",
                                        "secondaryReasons":  [
@@ -733,7 +733,7 @@
                                                            "cloudBase":  100,
                                                            "direction":  "V",
                                                            "degrees":  280,
-                                                           "weatherCode":  3,
+                                                           "weatherCode":  0,
                                                            "reason":  "Vindretningen er marginal (V), Marginal vind (3-4 m/s)",
                                                            "primaryReason":  "Vindretningen er marginal (V)",
                                                            "secondaryReasons":  [
@@ -1152,7 +1152,7 @@
                                                            "cloudBase":  100,
                                                            "direction":  "V",
                                                            "degrees":  267,
-                                                           "weatherCode":  3,
+                                                           "weatherCode":  2,
                                                            "reason":  "For lidt vind",
                                                            "primaryReason":  "For lidt vind",
                                                            "secondaryReasons":  [
@@ -1171,7 +1171,7 @@
                                                            "cloudBase":  0,
                                                            "direction":  "V",
                                                            "degrees":  267,
-                                                           "weatherCode":  0,
+                                                           "weatherCode":  3,
                                                            "reason":  "For lidt vind",
                                                            "primaryReason":  "For lidt vind",
                                                            "secondaryReasons":  [
@@ -1571,7 +1571,7 @@
                                                            "cloudBase":  100,
                                                            "direction":  "V",
                                                            "degrees":  280,
-                                                           "weatherCode":  3,
+                                                           "weatherCode":  0,
                                                            "reason":  "Forkert vindretning (V), Marginal vind (3-4 m/s)",
                                                            "primaryReason":  "Forkert vindretning (V)",
                                                            "secondaryReasons":  [
