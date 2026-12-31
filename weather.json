@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T23:30:04",
+    "updated":  "2027-01-01T00:00:04",
     "flyingHours":  "09:00-19:00",
     "forecastDays":  5,
     "sites":  [
@@ -30,85 +30,6 @@
                                        }
                                    ],
                       "days":  [
-                                   {
-                                       "date":  "2026-12-31",
-                                       "status":  "green",
-                                       "wind":  5.4,
-                                       "gust":  7.8,
-                                       "precipitation":  0,
-                                       "temperature":  5.9,
-                                       "dewPoint":  5.1,
-                                       "cloudBase":  50,
-                                       "direction":  "SV",
-                                       "degrees":  224,
-                                       "weatherCode":  3,
-                                       "reason":  "Gode vindforhold",
-                                       "primaryReason":  "Gode forhold for den valgte lokation",
-                                       "secondaryReasons":  [
-
-                                                            ],
-                                       "bestTime":  "13-16",
-                                       "windows":  [
-                                                       {
-                                                           "label":  "Formiddag",
-                                                           "range":  "09-13",
-                                                           "status":  "yellow",
-                                                           "wind":  5.4,
-                                                           "gust":  7.5,
-                                                           "precipitation":  0.3,
-                                                           "temperature":  5.6,
-                                                           "dewPoint":  4.9,
-                                                           "cloudBase":  50,
-                                                           "direction":  "S",
-                                                           "degrees":  176,
-                                                           "weatherCode":  51,
-                                                           "reason":  "Vindretningen er marginal (S), Nedbør i perioder",
-                                                           "primaryReason":  "Vindretningen er marginal (S)",
-                                                           "secondaryReasons":  [
-                                                                                    "Nedbør i perioder"
-                                                                                ]
-                                                       },
-                                                       {
-                                                           "label":  "Eftermiddag",
-                                                           "range":  "13-16",
-                                                           "status":  "green",
-                                                           "wind":  5.4,
-                                                           "gust":  7.8,
-                                                           "precipitation":  0,
-                                                           "temperature":  5.9,
-                                                           "dewPoint":  5.1,
-                                                           "cloudBase":  50,
-                                                           "direction":  "SV",
-                                                           "degrees":  224,
-                                                           "weatherCode":  3,
-                                                           "reason":  "Gode vindforhold",
-                                                           "primaryReason":  "Gode forhold for den valgte lokation",
-                                                           "secondaryReasons":  [
-
-                                                                                ]
-                                                       },
-                                                       {
-                                                           "label":  "Sen eftermiddag",
-                                                           "range":  "16-19",
-                                                           "status":  "red",
-                                                           "wind":  9.5,
-                                                           "gust":  13,
-                                                           "precipitation":  0.2,
-                                                           "temperature":  5.6,
-                                                           "dewPoint":  4.6,
-                                                           "cloudBase":  50,
-                                                           "direction":  "SV",
-                                                           "degrees":  231,
-                                                           "weatherCode":  51,
-                                                           "reason":  "For kraftig vind, Kraftigere vindstød, Nedbør i perioder",
-                                                           "primaryReason":  "For kraftig vind",
-                                                           "secondaryReasons":  [
-                                                                                    "Kraftigere vindstød",
-                                                                                    "Nedbør i perioder"
-                                                                                ]
-                                                       }
-                                                   ]
-                                   },
                                    {
                                        "date":  "2027-01-01",
                                        "status":  "red",
@@ -197,7 +118,7 @@
                                        "gust":  8.3,
                                        "precipitation":  0.6,
                                        "temperature":  3,
-                                       "dewPoint":  2.1,
+                                       "dewPoint":  2.2,
                                        "cloudBase":  100,
                                        "direction":  "N",
                                        "degrees":  1,
@@ -217,7 +138,7 @@
                                                            "gust":  8.3,
                                                            "precipitation":  0.6,
                                                            "temperature":  3,
-                                                           "dewPoint":  2.1,
+                                                           "dewPoint":  2.2,
                                                            "cloudBase":  100,
                                                            "direction":  "N",
                                                            "degrees":  1,
@@ -235,8 +156,8 @@
                                                            "wind":  5.6,
                                                            "gust":  8.3,
                                                            "precipitation":  0.5,
-                                                           "temperature":  2.5,
-                                                           "dewPoint":  1.7,
+                                                           "temperature":  2.6,
+                                                           "dewPoint":  1.8,
                                                            "cloudBase":  100,
                                                            "direction":  "N",
                                                            "degrees":  343,
@@ -423,6 +344,84 @@
                                                                                 ]
                                                        }
                                                    ]
+                                   },
+                                   {
+                                       "date":  "2027-01-05",
+                                       "status":  "green",
+                                       "wind":  4.4,
+                                       "gust":  8.7,
+                                       "precipitation":  0,
+                                       "temperature":  2.9,
+                                       "dewPoint":  0.9,
+                                       "cloudBase":  250,
+                                       "direction":  "S",
+                                       "degrees":  197,
+                                       "weatherCode":  3,
+                                       "reason":  "Gode vindforhold",
+                                       "primaryReason":  "Gode forhold for den valgte lokation",
+                                       "secondaryReasons":  [
+
+                                                            ],
+                                       "bestTime":  "13-16",
+                                       "windows":  [
+                                                       {
+                                                           "label":  "Formiddag",
+                                                           "range":  "09-13",
+                                                           "status":  "yellow",
+                                                           "wind":  4.1,
+                                                           "gust":  7.4,
+                                                           "precipitation":  0.1,
+                                                           "temperature":  2.3,
+                                                           "dewPoint":  1.1,
+                                                           "cloudBase":  100,
+                                                           "direction":  "SV",
+                                                           "degrees":  217,
+                                                           "weatherCode":  51,
+                                                           "reason":  "Nedbør i perioder",
+                                                           "primaryReason":  "Nedbør i perioder",
+                                                           "secondaryReasons":  [
+
+                                                                                ]
+                                                       },
+                                                       {
+                                                           "label":  "Eftermiddag",
+                                                           "range":  "13-16",
+                                                           "status":  "green",
+                                                           "wind":  4.4,
+                                                           "gust":  8.7,
+                                                           "precipitation":  0,
+                                                           "temperature":  2.9,
+                                                           "dewPoint":  0.9,
+                                                           "cloudBase":  250,
+                                                           "direction":  "S",
+                                                           "degrees":  197,
+                                                           "weatherCode":  3,
+                                                           "reason":  "Gode vindforhold",
+                                                           "primaryReason":  "Gode forhold for den valgte lokation",
+                                                           "secondaryReasons":  [
+
+                                                                                ]
+                                                       },
+                                                       {
+                                                           "label":  "Sen eftermiddag",
+                                                           "range":  "16-19",
+                                                           "status":  "yellow",
+                                                           "wind":  5.1,
+                                                           "gust":  8.8,
+                                                           "precipitation":  0.1,
+                                                           "temperature":  2.5,
+                                                           "dewPoint":  1,
+                                                           "cloudBase":  200,
+                                                           "direction":  "S",
+                                                           "degrees":  191,
+                                                           "weatherCode":  51,
+                                                           "reason":  "Nedbør i perioder",
+                                                           "primaryReason":  "Nedbør i perioder",
+                                                           "secondaryReasons":  [
+
+                                                                                ]
+                                                       }
+                                                   ]
                                    }
                                ]
                   },
@@ -454,91 +453,13 @@
                                    ],
                       "days":  [
                                    {
-                                       "date":  "2026-12-31",
-                                       "status":  "red",
-                                       "wind":  4.3,
-                                       "gust":  7.1,
-                                       "precipitation":  0,
-                                       "temperature":  4.3,
-                                       "dewPoint":  3.7,
-                                       "cloudBase":  50,
-                                       "direction":  "S",
-                                       "degrees":  174,
-                                       "weatherCode":  3,
-                                       "reason":  "Forkert vindretning (S)",
-                                       "primaryReason":  "Forkert vindretning (S)",
-                                       "secondaryReasons":  [
-
-                                                            ],
-                                       "bestTime":  "",
-                                       "windows":  [
-                                                       {
-                                                           "label":  "Formiddag",
-                                                           "range":  "09-13",
-                                                           "status":  "red",
-                                                           "wind":  4.3,
-                                                           "gust":  7.1,
-                                                           "precipitation":  0,
-                                                           "temperature":  4.3,
-                                                           "dewPoint":  3.7,
-                                                           "cloudBase":  50,
-                                                           "direction":  "S",
-                                                           "degrees":  174,
-                                                           "weatherCode":  3,
-                                                           "reason":  "Forkert vindretning (S)",
-                                                           "primaryReason":  "Forkert vindretning (S)",
-                                                           "secondaryReasons":  [
-
-                                                                                ]
-                                                       },
-                                                       {
-                                                           "label":  "Eftermiddag",
-                                                           "range":  "13-16",
-                                                           "status":  "red",
-                                                           "wind":  4.7,
-                                                           "gust":  8.2,
-                                                           "precipitation":  0.1,
-                                                           "temperature":  5.7,
-                                                           "dewPoint":  4.8,
-                                                           "cloudBase":  100,
-                                                           "direction":  "S",
-                                                           "degrees":  162,
-                                                           "weatherCode":  51,
-                                                           "reason":  "Forkert vindretning (S), Nedbør i perioder",
-                                                           "primaryReason":  "Forkert vindretning (S)",
-                                                           "secondaryReasons":  [
-                                                                                    "Nedbør i perioder"
-                                                                                ]
-                                                       },
-                                                       {
-                                                           "label":  "Sen eftermiddag",
-                                                           "range":  "16-19",
-                                                           "status":  "red",
-                                                           "wind":  5.5,
-                                                           "gust":  9.2,
-                                                           "precipitation":  1.2,
-                                                           "temperature":  3.6,
-                                                           "dewPoint":  2.7,
-                                                           "cloudBase":  100,
-                                                           "direction":  "SV",
-                                                           "degrees":  213,
-                                                           "weatherCode":  55,
-                                                           "reason":  "Forkert vindretning (SV), Regn",
-                                                           "primaryReason":  "Forkert vindretning (SV)",
-                                                           "secondaryReasons":  [
-                                                                                    "Regn"
-                                                                                ]
-                                                       }
-                                                   ]
-                                   },
-                                   {
                                        "date":  "2027-01-01",
                                        "status":  "red",
                                        "wind":  7.3,
                                        "gust":  11.9,
                                        "precipitation":  0,
-                                       "temperature":  3.9,
-                                       "dewPoint":  2.4,
+                                       "temperature":  4.1,
+                                       "dewPoint":  2.5,
                                        "cloudBase":  150,
                                        "direction":  "SV",
                                        "degrees":  223,
@@ -558,8 +479,8 @@
                                                            "wind":  7.3,
                                                            "gust":  11.9,
                                                            "precipitation":  0,
-                                                           "temperature":  3.9,
-                                                           "dewPoint":  2.4,
+                                                           "temperature":  4.1,
+                                                           "dewPoint":  2.5,
                                                            "cloudBase":  150,
                                                            "direction":  "SV",
                                                            "degrees":  223,
@@ -578,8 +499,8 @@
                                                            "wind":  6.8,
                                                            "gust":  11.1,
                                                            "precipitation":  0,
-                                                           "temperature":  4.3,
-                                                           "dewPoint":  2.6,
+                                                           "temperature":  4.5,
+                                                           "dewPoint":  2.8,
                                                            "cloudBase":  200,
                                                            "direction":  "SV",
                                                            "degrees":  208,
@@ -597,8 +518,8 @@
                                                            "wind":  6.3,
                                                            "gust":  11.3,
                                                            "precipitation":  0,
-                                                           "temperature":  3.4,
-                                                           "dewPoint":  1.8,
+                                                           "temperature":  3.5,
+                                                           "dewPoint":  2,
                                                            "cloudBase":  100,
                                                            "direction":  "S",
                                                            "degrees":  183,
@@ -617,8 +538,8 @@
                                        "wind":  3.8,
                                        "gust":  6.6,
                                        "precipitation":  0,
-                                       "temperature":  2.5,
-                                       "dewPoint":  1.6,
+                                       "temperature":  2.7,
+                                       "dewPoint":  1.8,
                                        "cloudBase":  50,
                                        "direction":  "N",
                                        "degrees":  9,
@@ -637,8 +558,8 @@
                                                            "wind":  3.8,
                                                            "gust":  6.6,
                                                            "precipitation":  0,
-                                                           "temperature":  2.5,
-                                                           "dewPoint":  1.6,
+                                                           "temperature":  2.7,
+                                                           "dewPoint":  1.8,
                                                            "cloudBase":  50,
                                                            "direction":  "N",
                                                            "degrees":  9,
@@ -656,8 +577,8 @@
                                                            "wind":  2.6,
                                                            "gust":  5.2,
                                                            "precipitation":  0,
-                                                           "temperature":  3.2,
-                                                           "dewPoint":  1.4,
+                                                           "temperature":  3.4,
+                                                           "dewPoint":  1.6,
                                                            "cloudBase":  200,
                                                            "direction":  "NV",
                                                            "degrees":  331,
@@ -675,8 +596,8 @@
                                                            "wind":  2.8,
                                                            "gust":  4.7,
                                                            "precipitation":  0,
-                                                           "temperature":  2.5,
-                                                           "dewPoint":  0.5,
+                                                           "temperature":  2.4,
+                                                           "dewPoint":  0.4,
                                                            "cloudBase":  200,
                                                            "direction":  "NV",
                                                            "degrees":  316,
@@ -844,6 +765,84 @@
                                                                                 ]
                                                        }
                                                    ]
+                                   },
+                                   {
+                                       "date":  "2027-01-05",
+                                       "status":  "red",
+                                       "wind":  3.9,
+                                       "gust":  7.2,
+                                       "precipitation":  0,
+                                       "temperature":  1.4,
+                                       "dewPoint":  0.8,
+                                       "cloudBase":  50,
+                                       "direction":  "S",
+                                       "degrees":  173,
+                                       "weatherCode":  45,
+                                       "reason":  "Forkert vindretning (S), Marginal vind (3-4 m/s)",
+                                       "primaryReason":  "Forkert vindretning (S)",
+                                       "secondaryReasons":  [
+                                                                "Marginal vind (3-4 m/s)"
+                                                            ],
+                                       "bestTime":  "",
+                                       "windows":  [
+                                                       {
+                                                           "label":  "Formiddag",
+                                                           "range":  "09-13",
+                                                           "status":  "red",
+                                                           "wind":  3.9,
+                                                           "gust":  7.2,
+                                                           "precipitation":  0,
+                                                           "temperature":  1.4,
+                                                           "dewPoint":  0.8,
+                                                           "cloudBase":  50,
+                                                           "direction":  "S",
+                                                           "degrees":  173,
+                                                           "weatherCode":  45,
+                                                           "reason":  "Forkert vindretning (S), Marginal vind (3-4 m/s)",
+                                                           "primaryReason":  "Forkert vindretning (S)",
+                                                           "secondaryReasons":  [
+                                                                                    "Marginal vind (3-4 m/s)"
+                                                                                ]
+                                                       },
+                                                       {
+                                                           "label":  "Eftermiddag",
+                                                           "range":  "13-16",
+                                                           "status":  "red",
+                                                           "wind":  4.3,
+                                                           "gust":  7.9,
+                                                           "precipitation":  0,
+                                                           "temperature":  1.8,
+                                                           "dewPoint":  1,
+                                                           "cloudBase":  100,
+                                                           "direction":  "S",
+                                                           "degrees":  162,
+                                                           "weatherCode":  3,
+                                                           "reason":  "Forkert vindretning (S)",
+                                                           "primaryReason":  "Forkert vindretning (S)",
+                                                           "secondaryReasons":  [
+
+                                                                                ]
+                                                       },
+                                                       {
+                                                           "label":  "Sen eftermiddag",
+                                                           "range":  "16-19",
+                                                           "status":  "red",
+                                                           "wind":  5.9,
+                                                           "gust":  10.9,
+                                                           "precipitation":  0,
+                                                           "temperature":  1.8,
+                                                           "dewPoint":  1.1,
+                                                           "cloudBase":  100,
+                                                           "direction":  "SØ",
+                                                           "degrees":  154,
+                                                           "weatherCode":  3,
+                                                           "reason":  "Forkert vindretning (SØ)",
+                                                           "primaryReason":  "Forkert vindretning (SØ)",
+                                                           "secondaryReasons":  [
+
+                                                                                ]
+                                                       }
+                                                   ]
                                    }
                                ]
                   },
@@ -875,91 +874,13 @@
                                    ],
                       "days":  [
                                    {
-                                       "date":  "2026-12-31",
-                                       "status":  "red",
-                                       "wind":  5,
-                                       "gust":  8.1,
-                                       "precipitation":  0,
-                                       "temperature":  5.2,
-                                       "dewPoint":  4.4,
-                                       "cloudBase":  100,
-                                       "direction":  "S",
-                                       "degrees":  186,
-                                       "weatherCode":  3,
-                                       "reason":  "Forkert vindretning (S)",
-                                       "primaryReason":  "Forkert vindretning (S)",
-                                       "secondaryReasons":  [
-
-                                                            ],
-                                       "bestTime":  "",
-                                       "windows":  [
-                                                       {
-                                                           "label":  "Formiddag",
-                                                           "range":  "09-13",
-                                                           "status":  "red",
-                                                           "wind":  5,
-                                                           "gust":  8.1,
-                                                           "precipitation":  0,
-                                                           "temperature":  5.2,
-                                                           "dewPoint":  4.4,
-                                                           "cloudBase":  100,
-                                                           "direction":  "S",
-                                                           "degrees":  186,
-                                                           "weatherCode":  3,
-                                                           "reason":  "Forkert vindretning (S)",
-                                                           "primaryReason":  "Forkert vindretning (S)",
-                                                           "secondaryReasons":  [
-
-                                                                                ]
-                                                       },
-                                                       {
-                                                           "label":  "Eftermiddag",
-                                                           "range":  "13-16",
-                                                           "status":  "red",
-                                                           "wind":  6,
-                                                           "gust":  9.1,
-                                                           "precipitation":  1.1,
-                                                           "temperature":  5.7,
-                                                           "dewPoint":  4.5,
-                                                           "cloudBase":  150,
-                                                           "direction":  "S",
-                                                           "degrees":  183,
-                                                           "weatherCode":  55,
-                                                           "reason":  "Forkert vindretning (S), Regn",
-                                                           "primaryReason":  "Forkert vindretning (S)",
-                                                           "secondaryReasons":  [
-                                                                                    "Regn"
-                                                                                ]
-                                                       },
-                                                       {
-                                                           "label":  "Sen eftermiddag",
-                                                           "range":  "16-19",
-                                                           "status":  "red",
-                                                           "wind":  5.9,
-                                                           "gust":  10.5,
-                                                           "precipitation":  0.7,
-                                                           "temperature":  3.4,
-                                                           "dewPoint":  2.4,
-                                                           "cloudBase":  100,
-                                                           "direction":  "SV",
-                                                           "degrees":  216,
-                                                           "weatherCode":  53,
-                                                           "reason":  "Forkert vindretning (SV), Nedbør i perioder",
-                                                           "primaryReason":  "Forkert vindretning (SV)",
-                                                           "secondaryReasons":  [
-                                                                                    "Nedbør i perioder"
-                                                                                ]
-                                                       }
-                                                   ]
-                                   },
-                                   {
                                        "date":  "2027-01-01",
                                        "status":  "red",
                                        "wind":  6.1,
                                        "gust":  11.2,
                                        "precipitation":  0.9,
-                                       "temperature":  3.7,
-                                       "dewPoint":  2.7,
+                                       "temperature":  3.6,
+                                       "dewPoint":  2.6,
                                        "cloudBase":  100,
                                        "direction":  "SV",
                                        "degrees":  228,
@@ -979,8 +900,8 @@
                                                            "wind":  6.1,
                                                            "gust":  11.2,
                                                            "precipitation":  0.9,
-                                                           "temperature":  3.7,
-                                                           "dewPoint":  2.7,
+                                                           "temperature":  3.6,
+                                                           "dewPoint":  2.6,
                                                            "cloudBase":  100,
                                                            "direction":  "SV",
                                                            "degrees":  228,
@@ -999,8 +920,8 @@
                                                            "wind":  6.7,
                                                            "gust":  11,
                                                            "precipitation":  0.2,
-                                                           "temperature":  4.3,
-                                                           "dewPoint":  2.8,
+                                                           "temperature":  4.2,
+                                                           "dewPoint":  2.6,
                                                            "cloudBase":  200,
                                                            "direction":  "SV",
                                                            "degrees":  213,
@@ -1018,8 +939,8 @@
                                                            "wind":  6.9,
                                                            "gust":  10.6,
                                                            "precipitation":  0,
-                                                           "temperature":  3.4,
-                                                           "dewPoint":  1.8,
+                                                           "temperature":  3.3,
+                                                           "dewPoint":  1.7,
                                                            "cloudBase":  150,
                                                            "direction":  "S",
                                                            "degrees":  178,
@@ -1038,8 +959,8 @@
                                        "wind":  2,
                                        "gust":  2.8,
                                        "precipitation":  0,
-                                       "temperature":  2.4,
-                                       "dewPoint":  1.9,
+                                       "temperature":  2.2,
+                                       "dewPoint":  1.8,
                                        "cloudBase":  50,
                                        "direction":  "SV",
                                        "degrees":  235,
@@ -1058,9 +979,9 @@
                                                            "wind":  2.5,
                                                            "gust":  3.9,
                                                            "precipitation":  0,
-                                                           "temperature":  2.2,
-                                                           "dewPoint":  1.4,
-                                                           "cloudBase":  100,
+                                                           "temperature":  2,
+                                                           "dewPoint":  1.2,
+                                                           "cloudBase":  50,
                                                            "direction":  "N",
                                                            "degrees":  6,
                                                            "weatherCode":  3,
@@ -1096,8 +1017,8 @@
                                                            "wind":  2,
                                                            "gust":  2.8,
                                                            "precipitation":  0,
-                                                           "temperature":  2.4,
-                                                           "dewPoint":  1.9,
+                                                           "temperature":  2.2,
+                                                           "dewPoint":  1.8,
                                                            "cloudBase":  50,
                                                            "direction":  "SV",
                                                            "degrees":  235,
@@ -1265,6 +1186,84 @@
                                                                                 ]
                                                        }
                                                    ]
+                                   },
+                                   {
+                                       "date":  "2027-01-05",
+                                       "status":  "red",
+                                       "wind":  3.8,
+                                       "gust":  6.7,
+                                       "precipitation":  0,
+                                       "temperature":  1.6,
+                                       "dewPoint":  1.3,
+                                       "cloudBase":  0,
+                                       "direction":  "S",
+                                       "degrees":  162,
+                                       "weatherCode":  3,
+                                       "reason":  "Forkert vindretning (S), Marginal vind (3-4 m/s)",
+                                       "primaryReason":  "Forkert vindretning (S)",
+                                       "secondaryReasons":  [
+                                                                "Marginal vind (3-4 m/s)"
+                                                            ],
+                                       "bestTime":  "",
+                                       "windows":  [
+                                                       {
+                                                           "label":  "Formiddag",
+                                                           "range":  "09-13",
+                                                           "status":  "red",
+                                                           "wind":  3.8,
+                                                           "gust":  6.7,
+                                                           "precipitation":  0,
+                                                           "temperature":  1.6,
+                                                           "dewPoint":  1.3,
+                                                           "cloudBase":  0,
+                                                           "direction":  "S",
+                                                           "degrees":  162,
+                                                           "weatherCode":  3,
+                                                           "reason":  "Forkert vindretning (S), Marginal vind (3-4 m/s)",
+                                                           "primaryReason":  "Forkert vindretning (S)",
+                                                           "secondaryReasons":  [
+                                                                                    "Marginal vind (3-4 m/s)"
+                                                                                ]
+                                                       },
+                                                       {
+                                                           "label":  "Eftermiddag",
+                                                           "range":  "13-16",
+                                                           "status":  "red",
+                                                           "wind":  3.9,
+                                                           "gust":  7.3,
+                                                           "precipitation":  0,
+                                                           "temperature":  2.3,
+                                                           "dewPoint":  1.4,
+                                                           "cloudBase":  100,
+                                                           "direction":  "S",
+                                                           "degrees":  162,
+                                                           "weatherCode":  3,
+                                                           "reason":  "Forkert vindretning (S), Marginal vind (3-4 m/s)",
+                                                           "primaryReason":  "Forkert vindretning (S)",
+                                                           "secondaryReasons":  [
+                                                                                    "Marginal vind (3-4 m/s)"
+                                                                                ]
+                                                       },
+                                                       {
+                                                           "label":  "Sen eftermiddag",
+                                                           "range":  "16-19",
+                                                           "status":  "red",
+                                                           "wind":  5.5,
+                                                           "gust":  9.8,
+                                                           "precipitation":  0,
+                                                           "temperature":  1.9,
+                                                           "dewPoint":  1,
+                                                           "cloudBase":  100,
+                                                           "direction":  "S",
+                                                           "degrees":  164,
+                                                           "weatherCode":  3,
+                                                           "reason":  "Forkert vindretning (S)",
+                                                           "primaryReason":  "Forkert vindretning (S)",
+                                                           "secondaryReasons":  [
+
+                                                                                ]
+                                                       }
+                                                   ]
                                    }
                                ]
                   },
@@ -1296,92 +1295,14 @@
                                    ],
                       "days":  [
                                    {
-                                       "date":  "2026-12-31",
-                                       "status":  "red",
-                                       "wind":  3.9,
-                                       "gust":  6.9,
-                                       "precipitation":  0,
-                                       "temperature":  4.4,
-                                       "dewPoint":  3.7,
-                                       "cloudBase":  50,
-                                       "direction":  "S",
-                                       "degrees":  180,
-                                       "weatherCode":  3,
-                                       "reason":  "Forkert vindretning (S), Marginal vind (3-4 m/s)",
-                                       "primaryReason":  "Forkert vindretning (S)",
-                                       "secondaryReasons":  [
-                                                                "Marginal vind (3-4 m/s)"
-                                                            ],
-                                       "bestTime":  "",
-                                       "windows":  [
-                                                       {
-                                                           "label":  "Formiddag",
-                                                           "range":  "09-13",
-                                                           "status":  "red",
-                                                           "wind":  3.9,
-                                                           "gust":  6.9,
-                                                           "precipitation":  0,
-                                                           "temperature":  4.4,
-                                                           "dewPoint":  3.7,
-                                                           "cloudBase":  50,
-                                                           "direction":  "S",
-                                                           "degrees":  180,
-                                                           "weatherCode":  3,
-                                                           "reason":  "Forkert vindretning (S), Marginal vind (3-4 m/s)",
-                                                           "primaryReason":  "Forkert vindretning (S)",
-                                                           "secondaryReasons":  [
-                                                                                    "Marginal vind (3-4 m/s)"
-                                                                                ]
-                                                       },
-                                                       {
-                                                           "label":  "Eftermiddag",
-                                                           "range":  "13-16",
-                                                           "status":  "red",
-                                                           "wind":  4.4,
-                                                           "gust":  7.4,
-                                                           "precipitation":  0,
-                                                           "temperature":  5.7,
-                                                           "dewPoint":  4.6,
-                                                           "cloudBase":  150,
-                                                           "direction":  "S",
-                                                           "degrees":  166,
-                                                           "weatherCode":  3,
-                                                           "reason":  "Forkert vindretning (S)",
-                                                           "primaryReason":  "Forkert vindretning (S)",
-                                                           "secondaryReasons":  [
-
-                                                                                ]
-                                                       },
-                                                       {
-                                                           "label":  "Sen eftermiddag",
-                                                           "range":  "16-19",
-                                                           "status":  "red",
-                                                           "wind":  5.1,
-                                                           "gust":  8.9,
-                                                           "precipitation":  0.7,
-                                                           "temperature":  3.7,
-                                                           "dewPoint":  2.8,
-                                                           "cloudBase":  100,
-                                                           "direction":  "SV",
-                                                           "degrees":  216,
-                                                           "weatherCode":  53,
-                                                           "reason":  "Forkert vindretning (SV), Nedbør i perioder",
-                                                           "primaryReason":  "Forkert vindretning (SV)",
-                                                           "secondaryReasons":  [
-                                                                                    "Nedbør i perioder"
-                                                                                ]
-                                                       }
-                                                   ]
-                                   },
-                                   {
                                        "date":  "2027-01-01",
                                        "status":  "red",
                                        "wind":  6.8,
                                        "gust":  11.1,
                                        "precipitation":  0,
-                                       "temperature":  3.7,
-                                       "dewPoint":  2.5,
-                                       "cloudBase":  50,
+                                       "temperature":  3.8,
+                                       "dewPoint":  2.6,
+                                       "cloudBase":  100,
                                        "direction":  "SV",
                                        "degrees":  226,
                                        "weatherCode":  3,
@@ -1399,9 +1320,9 @@
                                                            "wind":  6.8,
                                                            "gust":  11.1,
                                                            "precipitation":  0,
-                                                           "temperature":  3.7,
-                                                           "dewPoint":  2.5,
-                                                           "cloudBase":  50,
+                                                           "temperature":  3.8,
+                                                           "dewPoint":  2.6,
+                                                           "cloudBase":  100,
                                                            "direction":  "SV",
                                                            "degrees":  226,
                                                            "weatherCode":  3,
@@ -1418,9 +1339,9 @@
                                                            "wind":  6.6,
                                                            "gust":  10.7,
                                                            "precipitation":  0,
-                                                           "temperature":  4.2,
-                                                           "dewPoint":  2.7,
-                                                           "cloudBase":  150,
+                                                           "temperature":  4.3,
+                                                           "dewPoint":  2.9,
+                                                           "cloudBase":  200,
                                                            "direction":  "SV",
                                                            "degrees":  208,
                                                            "weatherCode":  3,
@@ -1438,7 +1359,7 @@
                                                            "gust":  10.7,
                                                            "precipitation":  0,
                                                            "temperature":  3.4,
-                                                           "dewPoint":  1.8,
+                                                           "dewPoint":  1.9,
                                                            "cloudBase":  150,
                                                            "direction":  "S",
                                                            "degrees":  187,
@@ -1457,8 +1378,8 @@
                                        "wind":  3.8,
                                        "gust":  7,
                                        "precipitation":  0.2,
-                                       "temperature":  2.5,
-                                       "dewPoint":  1.6,
+                                       "temperature":  2.6,
+                                       "dewPoint":  1.5,
                                        "cloudBase":  100,
                                        "direction":  "N",
                                        "degrees":  11,
@@ -1477,8 +1398,8 @@
                                                            "wind":  3.8,
                                                            "gust":  7,
                                                            "precipitation":  0.2,
-                                                           "temperature":  2.5,
-                                                           "dewPoint":  1.6,
+                                                           "temperature":  2.6,
+                                                           "dewPoint":  1.5,
                                                            "cloudBase":  100,
                                                            "direction":  "N",
                                                            "degrees":  11,
@@ -1496,7 +1417,7 @@
                                                            "wind":  3.1,
                                                            "gust":  5.9,
                                                            "precipitation":  0,
-                                                           "temperature":  3.1,
+                                                           "temperature":  3.2,
                                                            "dewPoint":  1.7,
                                                            "cloudBase":  150,
                                                            "direction":  "NV",
@@ -1515,8 +1436,8 @@
                                                            "wind":  2.9,
                                                            "gust":  4.6,
                                                            "precipitation":  0,
-                                                           "temperature":  2.2,
-                                                           "dewPoint":  0.5,
+                                                           "temperature":  2,
+                                                           "dewPoint":  0.3,
                                                            "cloudBase":  200,
                                                            "direction":  "NV",
                                                            "degrees":  318,
@@ -1681,6 +1602,84 @@
                                                            "primaryReason":  "Forkert vindretning (SØ)",
                                                            "secondaryReasons":  [
                                                                                     "Nedbør i perioder"
+                                                                                ]
+                                                       }
+                                                   ]
+                                   },
+                                   {
+                                       "date":  "2027-01-05",
+                                       "status":  "red",
+                                       "wind":  3.9,
+                                       "gust":  7.2,
+                                       "precipitation":  0,
+                                       "temperature":  1.4,
+                                       "dewPoint":  0.8,
+                                       "cloudBase":  50,
+                                       "direction":  "S",
+                                       "degrees":  173,
+                                       "weatherCode":  45,
+                                       "reason":  "Forkert vindretning (S), Marginal vind (3-4 m/s)",
+                                       "primaryReason":  "Forkert vindretning (S)",
+                                       "secondaryReasons":  [
+                                                                "Marginal vind (3-4 m/s)"
+                                                            ],
+                                       "bestTime":  "",
+                                       "windows":  [
+                                                       {
+                                                           "label":  "Formiddag",
+                                                           "range":  "09-13",
+                                                           "status":  "red",
+                                                           "wind":  3.9,
+                                                           "gust":  7.2,
+                                                           "precipitation":  0,
+                                                           "temperature":  1.4,
+                                                           "dewPoint":  0.8,
+                                                           "cloudBase":  50,
+                                                           "direction":  "S",
+                                                           "degrees":  173,
+                                                           "weatherCode":  45,
+                                                           "reason":  "Forkert vindretning (S), Marginal vind (3-4 m/s)",
+                                                           "primaryReason":  "Forkert vindretning (S)",
+                                                           "secondaryReasons":  [
+                                                                                    "Marginal vind (3-4 m/s)"
+                                                                                ]
+                                                       },
+                                                       {
+                                                           "label":  "Eftermiddag",
+                                                           "range":  "13-16",
+                                                           "status":  "red",
+                                                           "wind":  4.3,
+                                                           "gust":  7.9,
+                                                           "precipitation":  0,
+                                                           "temperature":  1.8,
+                                                           "dewPoint":  1,
+                                                           "cloudBase":  100,
+                                                           "direction":  "S",
+                                                           "degrees":  162,
+                                                           "weatherCode":  3,
+                                                           "reason":  "Forkert vindretning (S)",
+                                                           "primaryReason":  "Forkert vindretning (S)",
+                                                           "secondaryReasons":  [
+
+                                                                                ]
+                                                       },
+                                                       {
+                                                           "label":  "Sen eftermiddag",
+                                                           "range":  "16-19",
+                                                           "status":  "red",
+                                                           "wind":  5.9,
+                                                           "gust":  10.9,
+                                                           "precipitation":  0,
+                                                           "temperature":  1.8,
+                                                           "dewPoint":  1.1,
+                                                           "cloudBase":  100,
+                                                           "direction":  "SØ",
+                                                           "degrees":  154,
+                                                           "weatherCode":  3,
+                                                           "reason":  "Forkert vindretning (SØ)",
+                                                           "primaryReason":  "Forkert vindretning (SØ)",
+                                                           "secondaryReasons":  [
+
                                                                                 ]
                                                        }
                                                    ]
